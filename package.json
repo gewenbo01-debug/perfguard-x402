@@ -1,0 +1,25 @@
+{
+  "name": "perfguard-x402",
+  "version": "1.0.0",
+  "description": "Zero-dependency AI Performance Prompt Grader, Folded Flamegraph Hotspot Auditor & Amdahl Speedup Sanity Gate via CLI, Streamable HTTP MCP & Base USDC x402.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "perfguard-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "performance-prompts",
+    "flamegraph",
+    "amdahl",
+    "profiling",
+    "sre",
+    "x402",
+    "mcp",
+    "base-usdc"
+  ],
+  "license": "MIT"
+}
