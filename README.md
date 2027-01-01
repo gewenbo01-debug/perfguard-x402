@@ -1,5 +1,7 @@
 # PerfGuard x402 · AI Performance Prompt Grader & Amdahl Gate
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-perfguard-x402-4b805420/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-perfguard-x402-4b805420)
+
 Zero-dependency AI Performance Prompt Grader (`PRF-01..PRF-10`), Folded CPU/Off-CPU Flamegraph Hotspot Auditor, and Amdahl's Law Speedup Sanity Gate via CLI, Streamable HTTP MCP, and Base USDC x402 v2.
 
 ## Links
