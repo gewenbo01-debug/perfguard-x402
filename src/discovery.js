@@ -166,8 +166,17 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
             pricing: { currency: "USDC", network: "eip155:8453", amount: "0.01" },
           },
           requestBody: {
+            required: true,
             content: {
               "application/json": {
+                schema: {
+                  type: "object",
+                  properties: {
+                    prompt: { type: "string" },
+                    output: { type: "string" },
+                    profilerType: { type: "string" },
+                  },
+                },
                 example: { prompt: SAMPLE_NAIVE_PROMPT, profilerType: "pprof" },
               },
             },
@@ -189,8 +198,17 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
             pricing: { currency: "USDC", network: "eip155:8453", amount: "0.01" },
           },
           requestBody: {
+            required: true,
             content: {
               "application/json": {
+                schema: {
+                  type: "object",
+                  properties: {
+                    foldedText: { type: "string" },
+                    topN: { type: "number" },
+                  },
+                  required: ["foldedText"],
+                },
                 example: { foldedText: SAMPLE_FOLDED_STACKS, topN: 6 },
               },
             },
@@ -212,8 +230,17 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
             pricing: { currency: "USDC", network: "eip155:8453", amount: "0.01" },
           },
           requestBody: {
+            required: true,
             content: {
               "application/json": {
+                schema: {
+                  type: "object",
+                  properties: {
+                    targetSharePct: { type: "number" },
+                    claimedSpeedupPct: { type: "number" },
+                    engineeringHours: { type: "number" },
+                  },
+                },
                 example: { targetSharePct: 4, claimedSpeedupPct: 45, engineeringHours: 6 },
               },
             },
@@ -230,6 +257,7 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
       "/api/perf/fixtures": {
         get: {
           summary: "Calibrated performance prompt & flamegraph fixtures",
+          parameters: [{ name: "scenario", in: "query", required: false, schema: { type: "string" } }],
           "x-payment-info": {
             protocols: ["x402"],
             pricing: { currency: "USDC", network: "eip155:8453", amount: "0.01" },
