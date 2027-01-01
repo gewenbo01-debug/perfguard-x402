@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gewenbo01-debug/perfguard-x402",
-  "description": "Grade AI performance prompts, audit folded flamegraph hotpaths & check Amdahl speedup ceilings via MCP.",
+  "description": "Grade AI performance prompts, audit folded flamegraphs & check Amdahl speedup ceilings via MCP.",
   "repository": {
     "url": "https://github.com/gewenbo01-debug/perfguard-x402",
     "source": "github"
